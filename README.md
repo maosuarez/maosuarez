@@ -2,7 +2,6 @@
 
 Colombian software engineer focused on **automation, AI-assisted workflows, and developer tooling**. AI-native workflow (I build with **Claude Code** daily), used as a layer over engineering judgment, not a black box.
 
-- 🔐 Building **CryptEnv** — a local-first encrypted secrets vault for developers: Rust · Tauri · MCP · hotkey access
 - 🎙️ Contributing to **Minutes** (by Silverstein) & building **minutes-openclaw** — local audio transcription & AI meeting memory
 - 🛠️ Comfortable across the stack: Next.js/React, FastAPI, Rust/Tauri, Docker, Azure infra, n8n & Power Automate orchestration
 - 🧠 LLMs in production: agent-based development, structured outputs, provider-agnostic (Anthropic / Gemini)
@@ -11,7 +10,6 @@ Colombian software engineer focused on **automation, AI-assisted workflows, and 
 
 | Project | What it is | Stack | Links |
 | --- | --- | --- | --- |
-| **CryptEnv** | Local-first encrypted secrets vault, hotkey access | Rust, Tauri, MCP | [repo](https://github.com/maosuarez/CryptEnv) |
 | **Minutes** *(Contributor)* | Local-first AI meeting assistant & conversation memory + OpenClaw integration | Rust, whisper.cpp, MCP, Python | [upstream](https://github.com/silverstein/minutes) · [plugin](https://github.com/maosuarez/minutes-openclaw) |
 | **KodaVision** | AI smart glasses for the visually impaired (Gemini hackathon) | Python, Gemini 2.5, YOLOv8, OCR | [repo](https://github.com/maosuarez/KodaVision) |
 | **DGTCentaurTrixie** | Modernized 64-bit OS & UCI chess engines for DGT Centaur e-board | Python, Debian, arm64, Raspberry Pi | [repo](https://github.com/maosuarez/DGTCentaurTrixie) |
